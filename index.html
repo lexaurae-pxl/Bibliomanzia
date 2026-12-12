@@ -160,6 +160,9 @@
   .muro { margin-top: 2rem; display: grid; gap: .8rem; text-align: left; }
   .muro .card { border-left: 3px solid #a3763a; padding: .6rem 1rem; background: rgba(255,255,255,0.03); border-radius: 0 8px 8px 0; }
   .muro .card .w { font-style: italic; color: #f2e3c8; }
+  /* chiusura in due voci: pubblico e partner */
+  .blocco { border-top: 1px solid #8a5a22; margin-top: 2.6rem; padding-top: 1.8rem; }
+  .blocco .kicker { margin-bottom: 1rem; }
 
   /* componimento collettivo (caviardage) */
   .poem { max-width: 540px; margin: 1.6rem auto 0; text-align: center; font-style: italic; line-height: 2.1; color: #f2e3c8; font-size: 1.08rem; }
@@ -305,21 +308,29 @@
 <div class="fly hidden" id="s-grazie">
   <div class="reader">
     <p class="vol">BIBLIOMANZIA</p>
-    <p class="q">Grazie per aver dedicato del tempo ad ascoltarti.</p>
-    <p>Fallo più spesso, anche in biblioteca. <em>Ci vediamo lì.</em></p>
-    <p class="small" style="margin-top:2.2rem;">Se vuoi un percorso nella biblioteca della tua città, scrivici:</p>
-    <p><a href="mailto:progettobibliomanzia@gmail.com" style="color:#e8b34e;">progettobibliomanzia@gmail.com</a></p>
-    <div style="margin-top:2.4rem;">
-      <p class="small"><strong>Inquadra il QR Code</strong>, sostieni il progetto</p>
-      <div class="qr-slot">
-        <a href="https://www.paypal.com/pool/9tS5VfTNxo" target="_blank" rel="noopener">
-          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQgAAAEIAQAAAACLjVdSAAABjUlEQVR4nO1ZwZJCMQhLnP7/L2cPAVr34ml5zNY3jrY1h5gpEJDCh+f1CfBF/GPEAuiVCMRloag8HcO0TQ+rYDUICBS1T6cw7dMjtPBFsRJUnU5h2o6QrAr5LI9HEWsvmS9UIunjMQWxgPz1AiFCPBPIHKZ9ekR8UHBdcW3JqJnCtE2PjA0BEPOuVMRMYdrnP7STBhHBQsF3ZQzTPgQhSE4crrTErr6TmP49YgEQJYbxgKgIFV3qP8SqLIxMSh/qPn/6AihGnPhihDdlbAcxbUCU/3CRFUuJ7OimMO1BQJLLq6S07PHu0ylM++Il21pGVs2uv5nHCIS9BuE+Pz2HI8bebArTtniJaHHA7ADKzRSmfXogBUDJg0onN+qRCXXLEf2LLr0fqUl87mbuOj2oX8uwISpDNoVpX3/r1VZAbnNbeUxBnPN1xviD9mRX+vV3S5onx3eX5Y91bmL6EZPUa+en8SinQEp7yj4eUxDHfP3tD6matY9h2qdHzdfrclQTc9288PAfj/L4ImYifgAW9OC3moYGXgAAAABJRU5ErkJggg==" alt="QR code per sostenere Bibliomanzia su PayPal">
-        </a>
+    <div class="blocco" style="border-top:0;margin-top:0;padding-top:0;">
+      <p class="kicker">SEI SPETTATRICE O SPETTATORE</p>
+      <p class="q">Grazie per aver dedicato del tempo ad ascoltarti.</p>
+      <p>Fallo più spesso, anche in biblioteca. <em>Ci vediamo lì.</em></p>
+      <p class="small" style="margin-top:2rem;">Se vuoi un percorso nella biblioteca della tua città, scrivici:</p>
+      <p><a href="mailto:progettobibliomanzia@gmail.com" style="color:#e8b34e;">progettobibliomanzia@gmail.com</a></p>
+      <div style="margin-top:2.2rem;">
+        <p class="small"><strong>Inquadra il QR Code</strong>, sostieni il progetto</p>
+        <div class="qr-slot">
+          <a href="https://www.paypal.com/pool/9tS5VfTNxo" target="_blank" rel="noopener">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQgAAAEIAQAAAACLjVdSAAABjUlEQVR4nO1ZwZJCMQhLnP7/L2cPAVr34ml5zNY3jrY1h5gpEJDCh+f1CfBF/GPEAuiVCMRloag8HcO0TQ+rYDUICBS1T6cw7dMjtPBFsRJUnU5h2o6QrAr5LI9HEWsvmS9UIunjMQWxgPz1AiFCPBPIHKZ9ekR8UHBdcW3JqJnCtE2PjA0BEPOuVMRMYdrnP7STBhHBQsF3ZQzTPgQhSE4crrTErr6TmP49YgEQJYbxgKgIFV3qP8SqLIxMSh/qPn/6AihGnPhihDdlbAcxbUCU/3CRFUuJ7OimMO1BQJLLq6S07PHu0ylM++Il21pGVs2uv5nHCIS9BuE+Pz2HI8bebArTtniJaHHA7ADKzRSmfXogBUDJg0onN+qRCXXLEf2LLr0fqUl87mbuOj2oX8uwISpDNoVpX3/r1VZAbnNbeUxBnPN1xviD9mRX+vV3S5onx3eX5Y91bmL6EZPUa+en8SinQEp7yj4eUxDHfP3tD6matY9h2qdHzdfrclQTc9288PAfj/L4ImYifgAW9OC3moYGXgAAAABJRU5ErkJggg==" alt="QR code per sostenere Bibliomanzia su PayPal">
+          </a>
+        </div>
+        <p class="oppure">oppure</p>
+        <p><a class="sostieni" href="https://www.paypal.com/pool/9tS5VfTNxo" target="_blank" rel="noopener">Clicca qui per sostenere il progetto</a></p>
       </div>
-      <p class="oppure">oppure</p>
-      <p><a class="sostieni" href="https://www.paypal.com/pool/9tS5VfTNxo" target="_blank" rel="noopener">Clicca qui per sostenere il progetto</a></p>
     </div>
-    <p class="small" style="margin-top:2.6rem;opacity:.75;">Il percorso finisce qui: puoi chiudere questa pagina e passare al prossimo link. Grazie, a presto.</p>
+    <div class="blocco">
+      <p class="kicker">SEI UN/A POTENZIALE PARTNER O PER COLLABORAZIONE</p>
+      <p>La presentazione digitale finisce qui.</p>
+      <p class="small">Per maggiori informazioni e scheda tecnica, consulta il portfolio o <a href="mailto:progettobibliomanzia@gmail.com" style="color:#e8b34e;">contattaci</a>.</p>
+      <p class="small" style="margin-top:1.6rem;">Grazie, a presto.</p>
+    </div>
   </div>
 </div>
 
@@ -406,7 +417,6 @@
       </div>
       <p class="oppure">oppure</p>
       <p><a class="sostieni" href="https://www.paypal.com/pool/9tS5VfTNxo" target="_blank" rel="noopener">Clicca qui per sostenere il progetto</a></p>
-      <p class="small" style="margin-top:2.6rem;opacity:.75;">Il percorso finisce qui: puoi chiudere questa pagina e passare al prossimo link. Grazie, a presto.</p>
       <div class="actions">
         <button class="btn" id="verso-poema2" type="button">Continua →</button>
       </div>
